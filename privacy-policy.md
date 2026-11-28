@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 22.11.2026
+Last updated: 28.11.2026
 
 This Privacy Policy explains which personal data we process when you use the mobile app "Listened." (the "App"), the share pages at listened-share.lukasklein-dev.workers.dev and our support channels, why we do it and which rights you have.
 
@@ -138,7 +138,7 @@ We do not provide full music streaming.
 
 ### 3.11 Advertising (Google AdMob)
 
-The App shows ads between the items of the "For You" feed and of the activity feeds. Ads are labeled as such. They are provided by Google AdMob, a service of Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland ("Google").
+The App shows ads in the "For You" feed, between the items of feeds and lists (for example activity feeds, reviews, ratings and charts) and as single ads on pages such as Home, Search, the Lists tab, album, artist and profile pages. Ads are labeled as such. They are provided by Google AdMob, a service of Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland ("Google").
 
 To request, show and measure ads, the Google Mobile Ads software in the App processes:
 
@@ -146,10 +146,11 @@ To request, show and measure ads, the Google Mobile Ads software in the App proc
 - Your IP address and the approximate location derived from it
 - Device and app information, such as device model, operating system, app version and language
 - Your interactions with ads (views, clicks) and diagnostic data (crashes, performance)
+- The topic of the page an ad is shown on, so that the ad fits it: on album and artist pages the genre, the artist's name, the release type (album, single, EP) and the public Apple Music link of the album or artist; on all other pages only the general topic "music"
 
 Through Google, other ad partners can bid for an ad space and receive this data for it. The consent dialog lists them, and under "Manage options" you can decide per partner and purpose.
 
-We do not pass your account, your profile, your content or your "For You" usage data to Google or its ad partners.
+We do not pass your account, your profile, your content (ratings, reviews, lists, messages), the profiles of other users or your "For You" usage data to Google or its ad partners.
 
 **Your choice.** In the EEA, the United Kingdom and Switzerland, the App asks for your consent through Google's consent management platform (certified under the IAB Transparency & Consent Framework) before anything is read from or stored on your device for advertising. Depending on your choice, Google shows personalized ads (based on your interests), non-personalized ads or limited ads. Without consent you still see ads, but they are not personalized. On iOS, the App also asks for permission to track via Apple's App Tracking Transparency; if you decline, your advertising ID is not shared. In US states with privacy laws, you can opt out of the sale or sharing of your data in the same form.
 
