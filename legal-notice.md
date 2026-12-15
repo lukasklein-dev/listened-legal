@@ -1,6 +1,6 @@
 # Legal Notice (Impressum)
 
-Last updated: 16.11.2026
+Last updated: 15.12.2026
 
 Information according to § 5 DDG (German Digital Services Act)
 
@@ -9,6 +9,12 @@ LK-dev<br>
 Berliner Allee 9<br>
 66740 Saarlouis<br>
 Germany
+
+---
+
+## VAT identification number
+
+VAT identification number according to § 27a of the German VAT Act (UStG): DE466747990
 
 ---
 
